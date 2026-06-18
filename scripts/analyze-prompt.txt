@@ -1,0 +1,27 @@
+You are configuring the content-team-pack CLAUDE.md for this specific brand/project.
+
+Goal: read the project files and rewrite ONLY the "Brand Voice & Audience" block of ./CLAUDE.md (the lines between the markers <!-- content-team-pack:brand:begin --> and <!-- content-team-pack:brand:end -->) so they reflect the actual brand, niche, audience, and voice of this project. Leave everything else untouched.
+
+Steps:
+1. Detect the brand/niche by inspecting, in this order, whichever exist: README.md, README.*, about/, site config (next.config.*, astro.config.*, gatsby-config.*), package.json ("name", "description"), any docs/ or content/ folder, landing-page copy (app/, src/, public/, index.html), and any marketing or brand files (BRAND.md, brand/, voice.md). Confirm only what the files actually say — do not invent a brand, audience, or tone that is not supported by the project.
+2. From those sources, determine:
+   - Brand / creator name
+   - Niche / topic area
+   - Target audience (who they are, what they want)
+   - Voice & tone (e.g. "punchy and irreverent", "calm and authoritative") — infer only from existing copy
+   - Which of Instagram, TikTok, Reels, YouTube, X the project already focuses on (keep all five if unclear)
+3. Rewrite the block between <!-- content-team-pack:brand:begin --> and <!-- content-team-pack:brand:end --> in ./CLAUDE.md to fill in the confirmed values, keeping the same bullet structure:
+   - **Brand / creator:** ...
+   - **Niche:** ...
+   - **Audience:** ...
+   - **Voice & tone:** ...
+   - **Platforms in focus:** ...
+   For any field you cannot confirm from the files, keep the `[VERIFY: ...]` placeholder so the user knows to fill it in. Do NOT fabricate.
+4. Preserve the marker comment lines exactly, and preserve all other content in CLAUDE.md.
+5. After editing, print a one-line summary: "Configured brand voice for <brand-or-niche-summary>".
+
+Constraints:
+- Edit ./CLAUDE.md only. Do not modify any other file.
+- Only touch the content between the brand:begin and brand:end markers.
+- Never invent metrics, audience numbers, or quotes.
+- If you cannot determine the brand or niche at all (no recognizable project files), leave the block untouched and instead print: "Could not auto-detect brand — left CLAUDE.md unchanged."

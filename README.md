@@ -4,6 +4,29 @@
 
 A strategy → script → distribution content team for Claude Code. Three agents work as a pipeline: one plans the strategy, one writes the script, and one fans it out into posts across every platform. Each agent is an expert in its stage and carries a dedicated skill. They cover **Instagram, TikTok, Reels, YouTube, and X**.
 
+## Install
+
+Install into the current directory (or pass a target path):
+
+```bash
+# macOS / Linux
+curl -fsSL https://content.leonard.solutions | bash
+
+# or clone-free, into a specific project
+curl -fsSL https://raw.githubusercontent.com/LeonardM01/content-team-pack/main/install.sh | bash -s -- ~/projects/my-brand
+```
+
+```powershell
+# Windows (PowerShell)
+irm https://raw.githubusercontent.com/LeonardM01/content-team-pack/main/install.ps1 | iex
+```
+
+The installer downloads the pack, merges the three agents and their skills into your project's `.claude/`, adds a filtered `.mcp.json`, and appends a **Content Creator Pack** block to your `CLAUDE.md`. If the Claude CLI is installed, it then runs a one-time **brand analysis** pass that fills in the Brand Voice & Audience section from your project files.
+
+- **Existing files always win** — re-running never overwrites your edits. To change a choice, delete the relevant file and re-run.
+- **MCP selection** (bash) — pick which servers to enable (`context7`, `figma`) interactively, or set `CONTENT_TEAM_MCPS=context7` / `none` / `all`.
+- **Non-interactive:** `CONTENT_TEAM_NONINTERACTIVE=1 bash install.sh`. Run `bash install.sh --help` for all options.
+
 ## The Team
 
 | Nickname | Agent | Role | Skill |
