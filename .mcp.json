@@ -11,9 +11,6 @@
       "env": {
         "FIGMA_API_KEY": "${FIGMA_API_KEY}"
       }
-    },
-    "lean-ctx": {
-      "command": "lean-ctx"
     }
   }
 }

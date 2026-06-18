@@ -1,9 +1,16 @@
-<!-- dev-team-pack:begin -->
-# Content Creator Pack
-
 ## Platforms
 
 - Instagram, TikTok, Reels, YouTube, X — write platform-native content for each.
+
+## Brand Voice & Audience
+
+<!-- content-team-pack:brand:begin -->
+- **Brand / creator:** [VERIFY: not yet configured — run the installer's analysis pass or fill in manually]
+- **Niche:** [VERIFY: not yet configured]
+- **Audience:** [VERIFY: not yet configured]
+- **Voice & tone:** [VERIFY: not yet configured]
+- **Platforms in focus:** Instagram, TikTok, Reels, YouTube, X
+<!-- content-team-pack:brand:end -->
 
 ## The Pipeline (3 agents)
 
@@ -54,4 +61,3 @@ Use native Edit/StrReplace when available. If Edit requires Read and Read is una
 use `ctx_edit(path, old_string, new_string)` — it reads, replaces, and writes in one MCP call.
 NEVER loop trying to make Edit work. If it fails, switch to ctx_edit immediately.
 Write, Delete have no lean-ctx equivalent — use them normally.
-<!-- dev-team-pack:end -->
